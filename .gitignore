@@ -1,0 +1,58 @@
+# === Rust / Cargo ===
+# Ignore target directory (build output)
+target/
+
+# Ignore Cargo.lock for libraries (keep it for binaries)
+# Uncomment if this is a library crate
+# Cargo.lock
+
+# Ignore temporary build files
+**/*.rs.bk
+
+# === IDEs and Editors ===
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# IntelliJ / CLion / RustRover
+.idea/
+
+# Vim / Neovim
+*.swp
+*.swo
+*.swn
+
+# Emacs
+*~
+
+# === OS-specific ===
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*.out
+
+# === Misc ===
+# Logs and debug files
+*.log
+
+# Backup files
+*.bak
+*.tmp
+*.old
+
+# === Optional: development-specific ===
+# If you use rust-analyzer outside of the standard target folder
+.rust-analyzer/
+
+# If you use custom local scripts or tooling
+/scripts/local/
+/src/.env
+*.lock
