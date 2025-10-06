@@ -56,3 +56,4 @@ Desktop.ini
 /scripts/local/
 /src/.env
 *.lock
+.env

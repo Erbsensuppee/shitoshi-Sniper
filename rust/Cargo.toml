@@ -1,0 +1,11 @@
+[package]
+name = "solana_rpc_test"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0.100"
+solana-client = "3.0.5"
+solana-sdk = "3.0.0"
+tokio = "1.47.1"
+
